@@ -24,7 +24,7 @@ A migration playbook for moving a hybrid company from a legacy on-premises SIEM 
    - Weeks 3–4: Defender for Endpoint, on-premises Windows events.
    - Weeks 5–6: firewall (CEF/Syslog) and the second EDR.
    - Month 2: email protection and Defender for Cloud.
-2. **Rewrite rules, do not just translate them.** Each QRadar rule is classified as migrate, rewrite or retire ([methodology](docs/migration-methodology.md), in Portuguese). Example: a fixed-threshold AQL brute-force rule becomes a KQL rule that excludes machine accounts, separates brute force from password spraying and joins threat intelligence.
+2. **Rewrite rules, do not just translate them.** Each QRadar rule falls into one of four categories: A, migrate and improve; B, migrate as is; C, replace with native Sentinel content; D, retire ([methodology](docs/migration-methodology.md), in Portuguese). Example: a fixed-threshold AQL brute-force rule becomes a KQL rule that excludes machine accounts, separates brute force from password spraying and joins threat intelligence.
 3. **Replace dashboards with four workbooks:** SOC operations, identity and access, executive summary, threat hunting.
 4. **Automate the most repeated responses** with Logic Apps playbooks: block an IP in Conditional Access, disable a compromised account, enrich IPs with reputation data ([playbook design](playbooks/disable-compromised-account.md), in Portuguese).
 
